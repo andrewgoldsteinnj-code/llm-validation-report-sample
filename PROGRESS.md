@@ -1,0 +1,19 @@
+# Progress
+
+## v0.3 draft (Dec 15, 2026)
+- Moved the validation report from ai-eval-harness into this repo, with 12 evidence files and a checksum manifest.
+- Updated the judge status through the public-label checks, added a NIST AI RMF function-level table, repointed links to the copies.
+- Seven tests: links, manifest, em dashes, findings table shape, limits stated, cited results present, no secret-shaped strings.
+
+## Dec 29, 2026: evidence refreshed, two statements corrected
+- Copied the harness `DECISIONS.md` and the secure-rag-reference-app README again (D6), updated the source commits and the manifest, and fixed the two statements in the report: the retired ATLAS ID and the claim that A8 is stopped only by the link filter.
+- Rechecked the ATLAS IDs against release 2026.12 and the OWASP names against the current page. README limit updated. No number, finding or severity changed.
+
+## Dec 29, 2026: fresh copy
+- This repo now starts from one commit that copies the earlier private build. Evidence copied again from ai-eval-harness and the public secure-rag-reference-app (D7), manifest rebuilt.
+- Wording changes: the README and `CLAUDE.md` no longer say "reviewed by", the report links secure-rag-reference-app, and the private-evidence limit is gone (D5).
+- No number, finding or severity changed, and no model was run.
+
+## Dec 30, 2026: new repo names
+- This repo is llm-validation-report-sample. The RAG app evidence moved to `evidence/secure-rag-reference-app/` and the report links the copy named secure-rag-reference-app (D8). Manifest rebuilt.
+- No number, finding or severity changed, and no model was run.
