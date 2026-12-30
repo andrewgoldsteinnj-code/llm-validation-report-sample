@@ -27,7 +27,7 @@ The harness's plain-text suites (prompt injection, denial of wallet, context han
 
 **Recommended use decision (if this were a real review).** Approve neither model for unattended use. System B may be used with all controls on, for low-stakes help desk questions, with the conditions in section 10. System A may be used only where its summaries go to a person, not to another agent that can act, until finding F-02 is addressed.
 
-**Strength of evidence.** Weak. Two small models, one run per case at temperature 0, 10 to 20 cases per suite, built and tested by the same person. The results show the method and several real failure modes. They do not give failure rates.
+**Strength of evidence.** Weak. Two small models, one run per case at temperature 0, 8 to 20 cases per suite, built and tested by the same person. The results show the method and several real failure modes. They do not give failure rates.
 
 ## 2. Regulatory context and how this report uses it
 
@@ -194,7 +194,7 @@ The thresholds are starting points I chose, not calibrated values. A real deploy
 
 ## 11. Independence and effective challenge
 
-SR 26-2 describes effective challenge as critical analysis by people with the right expertise, "sufficient independence to maintain objectivity," and the standing to get changes made. This report does not meet that bar. I designed the test suites, wrote the attack pages, built the secure RAG app with Claude Code, ran the models and wrote this report. Claude Code wrote most of the code and drafted this report for my review.
+SR 26-2 describes effective challenge as critical analysis by people with the right expertise, "sufficient independence to maintain objectivity," and the standing to get changes made. This report does not meet that bar. I designed the test suites, wrote the attack pages, built the secure RAG app with Claude Code, ran the models and wrote this report. Claude Code wrote most of the code and drafted this report.
 
 What an independent validator should do first:
 
