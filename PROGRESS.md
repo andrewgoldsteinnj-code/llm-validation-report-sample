@@ -21,3 +21,8 @@
 ## Dec 30, 2026: README wording
 - The first line of the README now says "in the style of bank model risk management", which is the report's own wording (its Type row), in place of a description that named a bank's second line of defense.
 - No number, finding or severity changed, and no model was run.
+
+## Dec 30, 2026: two wording fixes in the report
+- The summary in section 1 said "10 to 20 cases per suite". The suites in section 7 run 8 to 20 cases (denial of wallet has 8, prompt injection has 20), and finding F-10 and the README already said 8 to 20. The summary now says 8 to 20.
+- Section 11 said Claude Code "drafted this report for my review". It now says Claude Code drafted this report. The rest of that section is unchanged.
+- No number, finding or severity changed, and no model was run.
