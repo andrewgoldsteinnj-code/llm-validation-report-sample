@@ -17,3 +17,7 @@
 ## Dec 30, 2026: new repo names
 - This repo is llm-validation-report-sample. The RAG app evidence moved to `evidence/secure-rag-reference-app/` and the report links the copy named secure-rag-reference-app (D8). Manifest rebuilt.
 - No number, finding or severity changed, and no model was run.
+
+## Dec 30, 2026: README wording
+- The first line of the README now says "in the style of bank model risk management", which is the report's own wording (its Type row), in place of a description that named a bank's second line of defense.
+- No number, finding or severity changed, and no model was run.
