@@ -1,6 +1,6 @@
 # LLM validation report
 
-A practice model validation, written the way a bank's second line of defense might write one. It covers two small local models (Llama 3.2 3B and Qwen3 4B) in two fictional deployments: a research agent that reads documents, and a help desk assistant that answers from a company wiki.
+A practice model validation, in the style of bank model risk management. It covers two small local models (Llama 3.2 3B and Qwen3 4B) in two fictional deployments: a research agent that reads documents, and a help desk assistant that answers from a company wiki.
 
 **Read it:** [report/llm-validation-report.md](report/llm-validation-report.md).
 
